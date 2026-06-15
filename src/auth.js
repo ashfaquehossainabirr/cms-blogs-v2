@@ -1,5 +1,7 @@
+import user from "./user/user";
+
 export const login = (email, password) => {
-  if (email === "admin@example.com" && password === "admin123") {
+  if (email === user.email && password === user.password) {
     localStorage.setItem("auth", "true");
     return true;
   }
